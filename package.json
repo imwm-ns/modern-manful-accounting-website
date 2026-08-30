@@ -4,8 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "bun --bun next dev",
-    "build": "bun --bun next build",
-    "start": "bun --bun next start",
+    "build": "next build",
+    "start": "next start",
+    "build:local": "bun --bun next build",
     "lint": "eslint",
     "test": "bun test"
   },

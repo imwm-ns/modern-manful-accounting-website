@@ -27,12 +27,15 @@ Next.js 16 loads a native SWC binary matching the running runtime's arch. The de
 installs the arm64 SWC binary — so plain `next dev` under that node fails with
 "Failed to load SWC binary for darwin/x64".
 
-**Fix already applied:** the `dev`/`build`/`start` scripts use `bun --bun next …`, so
-Next runs under Bun's arm64 runtime and picks up `@next/swc-darwin-arm64`. Just run
-`bun run dev` / `bun run build`. (Vercel builds are unaffected — it uses native node.)
+**Fix applied:** only the `dev` script uses `bun --bun next dev` (Bun's arm64 runtime
+picks up `@next/swc-darwin-arm64`). `build`/`start` are plain `next` — running Next 16's
+build under `bun --bun` **segfaults Bun on Vercel's Linux**, and Vercel has native node
+anyway. To build locally on this Rosetta-node machine, use `bun run build:local`
+(bun --bun) or an arm64 node: `PATH=/opt/homebrew/bin:$PATH bun run build`.
 
-Optional cleaner fix for other tooling: make the default node arm64 —
-`nvm install 24 --arch=arm64 --reinstall-packages-from=24 && nvm alias default 24`.
+Best permanent fix: make the default node arm64 —
+`nvm install 24 --arch=arm64 --reinstall-packages-from=24 && nvm alias default 24` —
+then every script works with plain node.
 
 ## Next.js 16 reminders
 
