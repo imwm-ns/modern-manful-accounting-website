@@ -1,0 +1,523 @@
+{
+  "common": {
+    "skipToContent": "Skip to main content",
+    "callNow": "Call now",
+    "chatLine": "Chat on LINE",
+    "getQuote": "Get a free quote",
+    "freeConsult": "Free consultation",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email",
+    "languageName": "English"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "pricing": "Pricing",
+    "about": "About",
+    "blog": "Blog",
+    "contact": "Contact",
+    "menu": "Menu",
+    "close": "Close"
+  },
+  "home": {
+    "meta": {
+      "title": "Accounting, Tax & Company Registration in Samut Prakan | Manfu Accounting",
+      "description": "Full-service accounting firm in Samut Prakan. Monthly bookkeeping, financial statements, tax filing, social security and company registration by a registered accountant. Free consultation, reply within one business day."
+    },
+    "hero": {
+      "badge": "Samut Prakan accounting firm",
+      "title": "Full-service accounting and tax so your business can move forward with confidence",
+      "subtitle": "Manfu Accounting handles bookkeeping, tax and financial statements for Thai SMEs — transparent, on time and easy to understand — so you can focus on sales and growth.",
+      "primaryCta": "Get a free quote",
+      "secondaryCta": "Call us",
+      "statYears": "years of experience",
+      "statClients": "clients served",
+      "trust": {
+        "experience": "{years}+ years of experience",
+        "clients": "Trusted by {clients}+ clients",
+        "registered": "Registered accountant",
+        "response": "Reply within one business day"
+      }
+    },
+    "services": {
+      "eyebrow": "Our services",
+      "title": "Every accounting and tax need in one place",
+      "description": "Pick only the services your business needs, or let us handle everything monthly.",
+      "viewAll": "View all services"
+    },
+    "process": {
+      "eyebrow": "How we work",
+      "title": "Getting started takes just 4 steps",
+      "steps": [
+        {
+          "title": "Free consultation",
+          "description": "We discuss your business, document volume and what you need."
+        },
+        {
+          "title": "Clear quote",
+          "description": "You get a flat monthly quote with no hidden fees."
+        },
+        {
+          "title": "Handover and onboarding",
+          "description": "We collect documents, set up your system and start bookkeeping."
+        },
+        {
+          "title": "Monthly reporting",
+          "description": "A monthly summary of results, taxes due and recommendations."
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "What clients ask before starting",
+      "items": [
+        {
+          "question": "How is the bookkeeping fee calculated?",
+          "answer": "A flat monthly fee based on document volume and business complexity. We always confirm the price before we start — no hidden fees."
+        },
+        {
+          "question": "Can I switch to you mid-year?",
+          "answer": "Yes. We coordinate the handover of documents and data from your previous accountant, check everything, and take over immediately without disrupting tax filing."
+        },
+        {
+          "question": "How do I send documents?",
+          "answer": "Originals, scans or photos via LINE all work. We keep an organised archive you can review any time."
+        },
+        {
+          "question": "Is my company data safe?",
+          "answer": "Client data is kept confidential under a non-disclosure agreement, with access limited to the people handling your account."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Ready to hand your books to us?",
+      "description": "Leave your contact details and our team will get back to you with a quote within one business day.",
+      "form": {
+        "name": "Full name",
+        "phone": "Phone number",
+        "businessType": "Type of business",
+        "message": "Additional details (optional)",
+        "submit": "Send my quote request",
+        "submitting": "Sending...",
+        "reassurance": "No cost • Reply within one business day",
+        "success": "We've received your details and will contact you as soon as possible.",
+        "error": "Something went wrong. Please try again or call us directly."
+      }
+    }
+  },
+  "services": {
+    "catalog": {
+      "company-registration": {
+        "name": "Company registration",
+        "summary": "Register companies, partnerships and VAT, with advice on the right business structure."
+      },
+      "monthly-bookkeeping": {
+        "name": "Monthly bookkeeping",
+        "summary": "Systematic bookkeeping, input/output VAT reports and a monthly close."
+      },
+      "tax-filing": {
+        "name": "Tax filing",
+        "summary": "Preparation and filing of PND 1, 3, 53, PP 30 and corporate income tax, on time."
+      },
+      "financial-statements": {
+        "name": "Financial statements",
+        "summary": "Annual financial statements, auditor coordination and submission to DBD and the Revenue Department."
+      },
+      "payroll-social-security": {
+        "name": "Payroll & social security",
+        "summary": "Payroll, withholding tax and monthly social security filing."
+      },
+      "audit-coordination": {
+        "name": "Auditor coordination",
+        "summary": "Preparing documents and coordinating the audit so it finishes on schedule."
+      },
+      "accounting-system-setup": {
+        "name": "Accounting system setup",
+        "summary": "Designing your chart of accounts, document flow and processes to fit your business."
+      }
+    },
+    "hub": {
+      "metaTitle": "Full-service accounting & tax services",
+      "metaDescription": "Manfu Accounting's services — company registration, monthly bookkeeping, tax filing, financial statements, social security and accounting system setup, handled by a registered accountant.",
+      "eyebrow": "Services",
+      "title": "Full-service accounting and tax",
+      "description": "Pick only the services your business needs, or let us handle everything monthly. Open any service for details and a quote."
+    },
+    "detail": {
+      "company-registration": {
+        "metaTitle": "Company registration in Samut Prakan, end to end",
+        "metaDescription": "Company, partnership and VAT registration with advice on business and tax structure. Get started within a few business days.",
+        "title": "End-to-end company registration, up and running fast",
+        "intro": "We handle everything from name reservation, drafting documents and filing the registration, through to VAT and social-security registration — and we advise on the shareholding and registered-capital structure that fits you.",
+        "includedTitle": "What's included",
+        "included": [
+          "Check and reserve the entity name",
+          "Draft the memorandum of association and company by-laws",
+          "File the incorporation with the Department of Business Development",
+          "Register for VAT (Phor.Phor.01) and as an employer",
+          "Advise on capital structure and tax incentives"
+        ],
+        "faq": {
+          "eyebrow": "FAQ",
+          "title": "What to know before registering a company",
+          "items": [
+            {
+              "question": "How long does registration take?",
+              "answer": "Usually 3–7 business days once we have all documents, depending on how quickly shareholders and directors respond."
+            },
+            {
+              "question": "How many shareholders and how much capital?",
+              "answer": "At least 2 shareholders are required; there is no legal minimum for registered capital, but we recommend an amount suited to your business type and future borrowing."
+            },
+            {
+              "question": "Do I need bookkeeping straight away?",
+              "answer": "You must have a bookkeeper from day one of incorporation. We can take over accounting and tax immediately."
+            }
+          ]
+        }
+      },
+      "monthly-bookkeeping": {
+        "metaTitle": "Monthly bookkeeping in Samut Prakan",
+        "metaDescription": "Flat-fee monthly bookkeeping — recording entries, input/output VAT reports, monthly close and a plain-language results summary.",
+        "title": "Monthly bookkeeping — see your numbers clearly every month",
+        "intro": "We record your books to standard, prepare the input/output VAT reports, and send you a results summary every month so you can decide from real numbers.",
+        "includedTitle": "What's included",
+        "included": [
+          "Record accounting entries from the month's documents",
+          "Prepare input and output VAT reports",
+          "Reconcile bank balances and receivables/payables",
+          "Monthly close and trial balance",
+          "Profit-and-loss summary and tax payable report"
+        ],
+        "faq": {
+          "eyebrow": "FAQ",
+          "title": "Common questions about monthly bookkeeping",
+          "items": [
+            {
+              "question": "How is the fee calculated?",
+              "answer": "A flat monthly fee based on document volume and complexity, confirmed before we start."
+            },
+            {
+              "question": "How do I send documents?",
+              "answer": "Originals, scans or photos via LINE all work. We keep an organised archive you can review any time."
+            },
+            {
+              "question": "When do I get the report?",
+              "answer": "By the date agreed each month — typically by the 15th of the following month."
+            }
+          ]
+        }
+      },
+      "tax-filing": {
+        "metaTitle": "Tax filing — PND, PP 30, corporate income tax, on time",
+        "metaDescription": "Preparation and filing of withholding tax (PND 1/3/53), VAT (PP 30) and corporate income tax (PND 50/51), complete and on time.",
+        "title": "Every tax return filed on time, no penalties",
+        "intro": "We calculate, prepare and file every tax type for your business, tell you the amount due in advance, and remind you of every deadline.",
+        "includedTitle": "The taxes we handle",
+        "included": [
+          "Withholding tax PND 1, 3, 53",
+          "VAT PP 30 and input/output VAT reports",
+          "Half-year and year-end corporate income tax PND 51/50",
+          "Filing through the Revenue Department e-Filing system",
+          "Deadline reminders and archiving of filing evidence"
+        ],
+        "faq": {
+          "eyebrow": "FAQ",
+          "title": "What to know about tax filing",
+          "items": [
+            {
+              "question": "Can late filings from the past be fixed?",
+              "answer": "Yes. We review prior periods, file amendments, and plan to minimise penalties and surcharges."
+            },
+            {
+              "question": "Does a small business need to register for VAT?",
+              "answer": "Registration is required once revenue exceeds THB 1.8M per year, or voluntarily to reclaim input VAT. We'll assess your case."
+            },
+            {
+              "question": "Who is responsible if a filing is wrong?",
+              "answer": "We double-check every return before filing and take responsibility for errors caused by our work."
+            }
+          ]
+        }
+      },
+      "financial-statements": {
+        "metaTitle": "Annual financial statements, filed with DBD and Revenue",
+        "metaDescription": "Annual financial statements to accounting standards, auditor coordination, and submission to the Department of Business Development and the Revenue Department.",
+        "title": "Annual financial statements — complete, correct, on deadline",
+        "intro": "We prepare your financial statements to accounting standards with auditable working papers, coordinate with the auditor, and file on time every year.",
+        "includedTitle": "What's included",
+        "included": [
+          "Statement of financial position and profit-and-loss statement",
+          "Notes to the financial statements",
+          "Working papers and supporting documents for the auditor",
+          "File PND 50 with the financial statements",
+          "Submit the financial statements (S.BorChor.3) to the DBD"
+        ],
+        "faq": {
+          "eyebrow": "FAQ",
+          "title": "What to know about closing the year",
+          "items": [
+            {
+              "question": "What is the filing deadline?",
+              "answer": "Shareholders must approve the statements within 4 months of the fiscal year-end, and the DBD filing is due within 1 month of approval."
+            },
+            {
+              "question": "Does the company need an auditor every year?",
+              "answer": "A limited company needs a licensed auditor to audit the statements every year. We coordinate and prepare the documents."
+            },
+            {
+              "question": "The books aren't done for the year — is there still time?",
+              "answer": "Often yes. We take on a full year of catch-up bookkeeping and close the year, but contact us as early as possible."
+            }
+          ]
+        }
+      },
+      "payroll-social-security": {
+        "metaTitle": "Payroll, withholding tax and social security",
+        "metaDescription": "Payroll calculation, employee withholding tax, payslips, and monthly social security filing — on deadline every period.",
+        "title": "Payroll and social security handled correctly every month",
+        "intro": "We calculate salaries, tax and social-security contributions in full, produce payslips, and file with the authorities on time every period.",
+        "includedTitle": "What's included",
+        "included": [
+          "Calculate salary, overtime and deductions",
+          "Calculate employee withholding tax (PND 1)",
+          "Produce payslips and a summary report",
+          "File monthly social security contributions",
+          "Annual PND 1 Kor and withholding certificates (50 Bis)"
+        ],
+        "faq": {
+          "eyebrow": "FAQ",
+          "title": "Common questions about payroll",
+          "items": [
+            {
+              "question": "How many employees do I need to use this?",
+              "answer": "From one employee. The fee is based on headcount."
+            },
+            {
+              "question": "Do I need to register as an employer first?",
+              "answer": "You must register as an employer with the Social Security Office within 30 days of having an employee. We handle it for you."
+            },
+            {
+              "question": "Is payroll data kept confidential?",
+              "answer": "Yes — access is limited to the people handling your account, under a non-disclosure agreement."
+            }
+          ]
+        }
+      },
+      "audit-coordination": {
+        "metaTitle": "Auditor coordination and audit document preparation",
+        "metaDescription": "We prepare working papers and supporting documents and coordinate with your licensed auditor so the audit finishes on schedule.",
+        "title": "Auditor coordination — audits finished on time",
+        "intro": "We get the documents and working papers ready for the audit, answer the auditor's questions, and keep the work on track for the filing deadline.",
+        "includedTitle": "What's included",
+        "included": [
+          "Prepare working papers and audit supporting documents",
+          "Reconcile key accounts and explain unusual items",
+          "Coordinate with and answer the auditor's questions",
+          "Track progress against the reporting deadline",
+          "Recommend a licensed auditor if you don't have one"
+        ],
+        "faq": {
+          "eyebrow": "FAQ",
+          "title": "What to know about the audit",
+          "items": [
+            {
+              "question": "Does Manfu audit the accounts itself?",
+              "answer": "We are your bookkeeper and coordinator, not your auditor — for legal independence — but we recommend auditors we trust."
+            },
+            {
+              "question": "Is the audit fee included?",
+              "answer": "The audit fee is charged directly by the auditor, separate from our coordination fee."
+            },
+            {
+              "question": "How long does an audit take?",
+              "answer": "It depends on company size and document readiness — usually 2–6 weeks. We prepare the documents to shorten it."
+            }
+          ]
+        }
+      },
+      "accounting-system-setup": {
+        "metaTitle": "Accounting system setup — chart of accounts and document flow for SMEs",
+        "metaDescription": "Design your chart of accounts, document system, workflows and accounting-software connections to fit your business.",
+        "title": "Set up an accounting system your business can grow into",
+        "intro": "We design your chart of accounts, document system and workflows to fit your business, and advise on accounting software and data connections so the numbers are right from the source.",
+        "includedTitle": "What's included",
+        "included": [
+          "Design a chart of accounts suited to your business type",
+          "Design forms and a document-filing system",
+          "Define approval steps and basic internal controls",
+          "Recommend and configure accounting software",
+          "Train your team to actually use the system"
+        ],
+        "faq": {
+          "eyebrow": "FAQ",
+          "title": "What to know about system setup",
+          "items": [
+            {
+              "question": "Should a new business set up a system right away?",
+              "answer": "Yes — setting it up early saves time and reduces errors long-term, and scales easily as the business grows."
+            },
+            {
+              "question": "Which accounting software should I use?",
+              "answer": "It depends on your size and business type. We recommend from real experience and are not tied to any one vendor."
+            },
+            {
+              "question": "Do I have to hire you for bookkeeping afterwards?",
+              "answer": "No. You can run it yourself or have us continue — the system works either way."
+            }
+          ]
+        }
+      }
+    }
+  },
+  "blog": {
+    "metaTitle": "Accounting & tax articles for SMEs",
+    "metaDescription": "Plain-language articles on accounting, tax and company registration for SME owners, from Manfu Accounting.",
+    "eyebrow": "Blog",
+    "title": "Accounting and tax, explained simply",
+    "description": "What SME owners should know, written from the real work we do for clients.",
+    "readTime": "{minutes} min read",
+    "backToBlog": "Back to the blog",
+    "relatedCtaTitle": "Want us to handle this for you?",
+    "relatedCtaText": "The first consultation is free. We reply within one business day."
+  },
+  "contact": {
+    "metaTitle": "Contact Manfu Accounting | Samut Prakan",
+    "metaDescription": "Contact Manfu Accounting by phone, LINE, or the quote form. We reply within one business day. First consultation is free.",
+    "eyebrow": "Contact us",
+    "title": "Talk to us about your accounting and tax",
+    "lead": "We reply within one business day. The first consultation is free.",
+    "channelsTitle": "Ways to reach us",
+    "phoneLabel": "Phone",
+    "lineLabel": "LINE Official",
+    "emailLabel": "Email",
+    "addressLabel": "Office address",
+    "hoursLabel": "Opening hours",
+    "hoursValue": "Mon–Fri 09:00–18:00 (closed weekends and public holidays)",
+    "mapTitle": "Office location",
+    "directions": "Open in Google Maps",
+    "formTitle": "Request a quote"
+  },
+  "pricing": {
+    "metaTitle": "Bookkeeping pricing — packages and rates",
+    "metaDescription": "Manfu Accounting's bookkeeping packages with clear starting prices, chosen by business size — from new businesses to full accounting, tax and financial-statement coverage.",
+    "eyebrow": "Pricing",
+    "title": "Clear packages, a price you can plan around",
+    "description": "Choose a package by business size and document volume. No hidden fees on any package.",
+    "perMonth": "/ month",
+    "highlightBadge": "Most popular",
+    "cta": "Get a quote",
+    "note": "Prices shown are starting points and adjust to your real document volume and complexity. Get a quote for an exact price for your business.",
+    "plans": {
+      "starter": {
+        "name": "Starter",
+        "tagline": "New business, low document volume",
+        "features": [
+          "Monthly bookkeeping",
+          "Prepare and file VAT (PP 30)",
+          "Prepare and file withholding tax",
+          "Annual financial statements and PND 50 filing",
+          "Submit financial statements to the DBD",
+          "Accounting and tax advice for the whole term"
+        ]
+      },
+      "business": {
+        "name": "Business",
+        "tagline": "A growing SME",
+        "features": [
+          "Everything in Starter",
+          "Monthly results summary report",
+          "Bank and receivables/payables reconciliation",
+          "Payroll and social security filing (up to 10 staff)",
+          "Quarterly basic tax planning",
+          "Auditor coordination"
+        ]
+      },
+      "complete": {
+        "name": "Complete",
+        "tagline": "Accounting, tax and statements, fully covered",
+        "features": [
+          "Everything in Business",
+          "Payroll for unlimited headcount",
+          "Accounting-system and document setup for your business",
+          "Management reporting and cost analysis",
+          "A dedicated accounting and tax advisor, priority replies",
+          "Monthly tax-plan review"
+        ]
+      }
+    },
+    "compareTitle": "What each package includes",
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Pricing questions",
+      "items": [
+        {
+          "question": "How different is the real price from the starting price?",
+          "answer": "It depends on document volume and complexity. We assess from your real documents and always confirm the exact price before we start."
+        },
+        {
+          "question": "Is there a long-term lock-in?",
+          "answer": "The contract runs annually with the fiscal year and can be ended on agreed terms. There is no penalty if the work hasn't started."
+        },
+        {
+          "question": "How is payment made?",
+          "answer": "Monthly or quarterly, whichever suits you, by transfer to the company account, with a receipt / tax invoice issued."
+        },
+        {
+          "question": "Do I change package as the business grows?",
+          "answer": "You can change package any time. We'll suggest it when the workload clearly changes."
+        }
+      ]
+    }
+  },
+  "about": {
+    "metaTitle": "About Manfu Accounting | Samut Prakan accounting firm",
+    "metaDescription": "Manfu Accounting is a full-service accounting firm in Samut Prakan, handling accounting and tax for Thai SMEs — transparent, on time and easy to understand.",
+    "eyebrow": "About us",
+    "title": "The accounting firm Thai SMEs trust",
+    "lead": "We believe business owners should understand their own numbers — not just hand over documents and wait for a result.",
+    "story": [
+      "Manfu Accounting started by helping family businesses and shops in Samut Prakan get their accounting and tax right. From a handful of clients it grew into a full-service firm serving many kinds of business.",
+      "We focus specifically on SMEs, because we understand that owners have limited time and want clear answers, not complicated accounting jargon.",
+      "Every piece of our work is double-checked before it goes out, and you have a person responsible for your account whom you can reach directly."
+    ],
+    "statsTitle": "Our numbers",
+    "stats": [
+      { "value": "10+", "label": "years of experience" },
+      { "value": "200+", "label": "businesses served" },
+      { "value": "98%", "label": "clients renew each year" }
+    ],
+    "valuesTitle": "What we stand for",
+    "values": [
+      { "title": "Transparent pricing", "description": "A clear price before we start, with no hidden fees." },
+      { "title": "On time, every deadline", "description": "Tax and statement filings on time, with advance reminders every period." },
+      { "title": "Explained clearly", "description": "Numbers summarised in language an owner can understand and act on." },
+      { "title": "Confidential", "description": "Client data is confidential, with access limited to the people handling your account." }
+    ],
+    "teamTitle": "The team",
+    "team": [
+      { "name": "Somruethai (sample)", "role": "Accounting Manager", "bio": "8+ years handling bookkeeping and year-end close for SMEs." },
+      { "name": "Thanakorn (sample)", "role": "Tax Specialist", "bio": "Specialises in corporate tax and tax planning for SMEs." },
+      { "name": "Pimchanok (sample)", "role": "Client Advisor", "bio": "Coordinates and looks after clients to get answers as fast as possible." }
+    ],
+    "credentialsTitle": "Licences and registration",
+    "credentials": [
+      "Bookkeepers registered with the Federation of Accounting Professions",
+      "Registered as an accounting firm with the Department of Business Development",
+      "Ongoing professional development per the Federation's requirements"
+    ]
+  },
+  "footer": {
+    "tagline": "Full-service accounting firm for Thai SMEs",
+    "servicesTitle": "Services",
+    "companyTitle": "Company",
+    "contactTitle": "Contact",
+    "hours": "Mon–Fri 09:00–18:00",
+    "rights": "All rights reserved"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "This page may have been moved or removed.",
+    "home": "Back to home"
+  }
+}

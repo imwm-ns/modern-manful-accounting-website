@@ -3,19 +3,33 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "dev": "bun --bun next dev",
+    "build": "bun --bun next build",
+    "start": "bun --bun next start",
+    "lint": "eslint",
+    "test": "bun test"
   },
   "dependencies": {
+    "@next/third-parties": "^16.3.3",
+    "gray-matter": "^4.0.3",
     "next": "16.3.3",
+    "next-intl": "^4.14.1",
+    "next-mdx-remote": "^6.0.0",
     "react": "19.2.8",
-    "react-dom": "19.2.8"
+    "react-dom": "19.2.8",
+    "resend": "^6.25.0",
+    "server-only": "^0.0.1",
+    "zod": "^4.5.2"
   },
   "devDependencies": {
+    "@happy-dom/global-registrator": "^20.12.0",
     "@tailwindcss/postcss": "^4",
-    "@types/node": "^20",
+    "@testing-library/dom": "^10.4.1",
+    "@testing-library/jest-dom": "^7.0.1",
+    "@testing-library/react": "^16.3.3",
+    "@types/bun": "^1.4.0",
+    "@types/mdx": "^2.0.14",
+    "@types/node": "^24",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
@@ -29,6 +43,8 @@
     "unrs-resolver"
   ],
   "trustedDependencies": [
+    "@parcel/watcher",
+    "@swc/core",
     "sharp",
     "unrs-resolver"
   ]
