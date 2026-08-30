@@ -14,7 +14,7 @@ tasks 01–04 it must also cover:
 ## Step 2 — default OG image
 `src/app/[locale]/opengraph-image.tsx` — one static-ish branded OG for every page
 that doesn't set its own (home, services hub, pricing, about, contact). `next/og`
-`ImageResponse`, 1200×630: off-white ground, orange `brand-700` block, "แมนฟู การบัญชี
+`ImageResponse`, 1200×630: off-white ground, orange `brand-700` block, "หม่านฟู๋ การบัญชี
 · Manfu Accounting", tagline. **Next 16:** `params` is a Promise even here.
 Blog posts already have their own from Task 04.
 

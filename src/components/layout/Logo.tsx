@@ -7,7 +7,7 @@ export function Logo({ className }: { className?: string }) {
     <Link
       href="/"
       className={className}
-      aria-label={locale === "th" ? "แมนฟู การบัญชี หน้าแรก" : "Manfu Accounting home"}
+      aria-label={locale === "th" ? "หม่านฟู๋ การบัญชี หน้าแรก" : "Manfu Accounting home"}
     >
       <span className="flex items-center gap-2 text-lg font-extrabold tracking-tight text-ink-900">
         <span
@@ -17,7 +17,7 @@ export function Logo({ className }: { className?: string }) {
           M
         </span>
         <span>
-          {locale === "th" ? "แมนฟู" : "Manfu"}
+          {locale === "th" ? "หม่านฟู๋" : "Manfu"}
           <span className="text-brand-700">
             {locale === "th" ? " การบัญชี" : " Accounting"}
           </span>

@@ -8,7 +8,7 @@
  */
 export const business = {
   legalName: {
-    th: "แมนฟู การบัญชี", // TODO(owner): confirm exact registered name
+    th: "หม่านฟู๋ การบัญชี", // TODO(owner): confirm exact registered name
     en: "Manfu Accounting Management",
   },
   shortName: "Manfu Accounting",

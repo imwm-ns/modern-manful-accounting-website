@@ -54,7 +54,7 @@ export async function generateMetadata({
     }),
     title: {
       default: t("title"),
-      template: `%s · ${locale === "th" ? "แมนฟู การบัญชี" : "Manfu Accounting"}`,
+      template: `%s · ${locale === "th" ? "หม่านฟู๋ การบัญชี" : "Manfu Accounting"}`,
     },
     metadataBase: new URL(siteUrl),
   };

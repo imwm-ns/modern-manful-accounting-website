@@ -45,7 +45,7 @@ export default async function Image({
             M
           </div>
           <div style={{ fontSize: 30, fontWeight: 700, color: "#1c1917" }}>
-            {locale === "th" ? "แมนฟู การบัญชี" : "Manfu Accounting"}
+            {locale === "th" ? "หม่านฟู๋ การบัญชี" : "Manfu Accounting"}
           </div>
         </div>
         <div

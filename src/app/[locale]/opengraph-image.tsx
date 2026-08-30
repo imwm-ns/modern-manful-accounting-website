@@ -44,7 +44,7 @@ export default async function Image({
             M
           </div>
           <div style={{ fontSize: 44, fontWeight: 700, color: "#1c1917" }}>
-            {th ? "แมนฟู การบัญชี" : "Manfu Accounting"}
+            {th ? "หม่านฟู๋ การบัญชี" : "Manfu Accounting"}
           </div>
         </div>
         <div style={{ fontSize: 34, color: "#44403c", maxWidth: 900 }}>
